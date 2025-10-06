@@ -1,2 +1,2 @@
-# cv-builder
-simple cv builder tool
+# Simple-CV
+a CV builder tool
